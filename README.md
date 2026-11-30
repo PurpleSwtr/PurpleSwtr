@@ -27,6 +27,33 @@
 <table>
   <tr>
     <td colspan="3" align="center">
+      <a href="https://github.com/PurpleSwtr/asu-schedule">
+        <img src="./assets/asu-schedule-banner.gif" alt="AsuSchedule - расписание МАДИ">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top">
+      Удобное расписание занятий, которое реально используют уже два потока студентов. Парсинг с официального сайта, правильные пары «1 раз в месяц», заметки и календарь, свайпы, гибкая персонализация.
+      <a href="https://purpleswtr.github.io/asu-schedule/">Открыть сайт</a>
+    </td>
+    <td width="20%" valign="top">
+      <img src="https://img.shields.io/github/stars/PurpleSwtr/asu-schedule?style=social" alt="GitHub stars">
+      <img src="https://img.shields.io/github/last-commit/PurpleSwtr/asu-schedule?&logo=github" alt="GitHub last commit" />
+    </td>
+    <td width="40%" valign="top">
+      <img alt="Nuxt 4" src="https://img.shields.io/badge/Nuxt-4-00DC82?style=flat&logo=nuxt&logoColor=white">
+      <img alt="Vue 3" src="https://img.shields.io/badge/Vue-3-4FC08D?style=flat&logo=vue.js&logoColor=white">
+      <img alt="Nuxt UI" src="https://img.shields.io/badge/Nuxt%20UI-4-00DC82?style=flat&logo=nuxt&logoColor=white">
+      <img alt="Motion" src="https://img.shields.io/badge/Motion-fff312?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTAzIDM4NiI+PHBhdGggZmlsbD0iIzAwMDAwMCIgZD0iTTQxNi40NzMgMCAxOTguNTQgMzg1LjY2SDBMMTcwLjE3IDg0LjUyMkMxOTYuNTQ5IDM3Ljg0MiAyNjIuMzc3IDAgMzE3LjIwMyAwWm00ODYuODc1IDk2LjQxNWMwLTUzLjI0OSA0NC40NDQtOTYuNDE1IDk5LjI3LTk2LjQxNSA1NC44MjYgMCA5OS4yNyA0My4xNjYgOTkuMjcgOTYuNDE1IDAgNTMuMjQ4LTQ0LjQ0NCA5Ni40MTUtOTkuMjcgOTYuNDE1LTU0LjgyNiAwLTk5LjI3LTQzLjE2Ny05OS4yNy05Ni40MTVaTTQ1My42OTkgMGgxOTguNTRMNDM0LjMwNiAzODUuNjZoLTE5OC41NFptMjM0LjQ5MiAwaDE5OC41NDJMNzE2LjU2IDMwMS4xMzhjLTI2LjM3OCA0Ni42OC05Mi4yMDcgODQuNTIyaC05OS4yN1oiLz48L3N2Zz4=">
+      <img alt="Python" src="https://img.shields.io/badge/Python-скрипты_парсеров-3776AB?style=flat&logo=python&logoColor=white">
+      <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat&logo=githubpages&logoColor=white">
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td colspan="3" align="center">
       <a href="https://github.com/PurpleSwtr/docstr-health">
         <img src="./assets/docstr-health-badge.png" alt="Image" />
       </a>
